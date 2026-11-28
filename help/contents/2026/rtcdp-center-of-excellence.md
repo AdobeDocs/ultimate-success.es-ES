@@ -22,7 +22,7 @@ ht-degree: 1%
 
 ¿Cómo convertir la complejidad de la audiencia en una acción coordinada? Esta sesión práctica proporciona a los arquitectos empresariales y a los propietarios de plataformas un marco para organizar equipos, propiedad, gobernanza, activación y medición en Adobe Experience Platform y Real-Time CDP para que las unidades de negocio puedan trabajar juntas con mayor claridad y responsabilidad.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508597/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508601/?captions=spa&learn=on&enablevpops)
 
 ## Principales conclusiones
 
